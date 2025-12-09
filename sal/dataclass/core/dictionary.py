@@ -150,14 +150,14 @@ class Dictionary(DataObject):
         promotion_table = {
             int: np.int64,
             float: np.float64,
-            bool: np.bool
+            bool: np.bool_
         }
 
         supported_types = [
             np.int8, np.int16, np.int32, np.int64,
             np.uint8, np.uint16, np.uint32, np.uint64,
             np.float32, np.float64,
-            np.bool,
+            np.bool_,
             str
         ]
 
