@@ -20,7 +20,7 @@ class TestDictionary(unittest.TestCase):
             'float_value': float(0.0),
             'fp32_value': np.float32(1.0),
             'fp64_value': np.float64(2.0),
-            'numpy_bool_value': np.bool(True),
+            'numpy_bool_value': np.bool_(True),
             'bool_value': bool(True),
             'string_value': str('Test string.')
         }
@@ -38,8 +38,8 @@ class TestDictionary(unittest.TestCase):
             'float_value': np.float64(0.0),
             'fp32_value': np.float32(1.0),
             'fp64_value': np.float64(2.0),
-            'numpy_bool_value': np.bool(True),
-            'bool_value': np.bool(True),
+            'numpy_bool_value': np.bool_(True),
+            'bool_value': np.bool_(True),
             'string_value': str('Test string.')
         }
 
@@ -62,8 +62,8 @@ class TestDictionary(unittest.TestCase):
                 'float_value': np.float64(0.0),
                 'fp32_value': np.float32(1.0),
                 'fp64_value': np.float64(2.0),
-                'numpy_bool_value': np.bool(True),
-                'bool_value': np.bool(True),
+                'numpy_bool_value': np.bool_(True),
+                'bool_value': np.bool_(True),
                 'string_value': str('Test string.')
             }
         }

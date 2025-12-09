@@ -7,7 +7,7 @@ from sal.dataclass import Scalar
 @pytest.mark.parametrize('value, expected_type',
                          [(1, np.int64),
                           (1., np.float64),
-                          (True, np.bool),
+                          (True, np.bool_),
                           (np.int8(1), np.int8),
                           (np.int16(1), np.int16),
                           (np.int32(1), np.int32),
@@ -18,7 +18,7 @@ from sal.dataclass import Scalar
                           (np.uint64(1), np.uint64),
                           (np.float32(1.), np.float32),
                           (np.float32(1.), np.float32),
-                          (np.bool(1), np.bool)])
+                          (np.bool_(1), np.bool_)])
 def test_scalar_santise(scalar, value, expected_type):
 
     """
