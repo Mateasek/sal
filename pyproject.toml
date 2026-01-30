@@ -6,11 +6,11 @@ authors = ["Your Name <you@example.com>"]
 license = "EUPL"
 
 [tool.poetry.dependencies]
-python = "^3.6"
+python = "^3.9"
 flask = "^0.12.2"
 flask-restful = "^0.3.8"
 ldap3 = "^2.8.1"
-numpy = "^1.19.2"
+numpy = "^2.0"
 requests = "^2.14.2"
 
 [tool.poetry.dev-dependencies]
